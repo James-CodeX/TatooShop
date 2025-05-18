@@ -13,11 +13,8 @@ const HomePage = () => {
       {/* Hero Section */}
       <section className="relative h-screen flex items-center justify-center overflow-hidden">
         <div 
-          className="absolute inset-0 bg-cover bg-center"
-          style={{ 
-            backgroundImage: 'url(https://images.pexels.com/photos/1894346/pexels-photo-1894346.jpeg)',
-            backgroundPosition: 'center'
-          }}
+          className="absolute inset-0 bg-dark-texture bg-cover bg-center"
+          style={{ backgroundPosition: 'center' }}
         >
           <div className="absolute inset-0 bg-primary/70"></div>
         </div>
