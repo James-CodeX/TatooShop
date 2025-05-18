@@ -37,7 +37,7 @@ const AboutPage = () => {
               <div className="relative">
                 <div className="aspect-[4/5] rounded-lg overflow-hidden">
                   <img
-                    src="https://images.pexels.com/photos/1759622/pexels-photo-1759622.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=750&w=1260"
+                    src="https://images.pexels.com/photos/2062877/pexels-photo-2062877.jpeg"
                     alt="Alex Rivera, Tattoo Artist"
                     className="w-full h-full object-cover"
                   />
@@ -171,21 +171,21 @@ const AboutPage = () => {
               <div className="grid grid-cols-2 gap-4">
                 <div className="aspect-square rounded-lg overflow-hidden">
                   <img 
-                    src="https://images.pexels.com/photos/6867370/pexels-photo-6867370.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=750&w=1260" 
+                    src="https://images.pexels.com/photos/1894350/pexels-photo-1894350.jpeg" 
                     alt="Studio Interior" 
                     className="w-full h-full object-cover"
                   />
                 </div>
                 <div className="aspect-square rounded-lg overflow-hidden">
                   <img 
-                    src="https://images.pexels.com/photos/7195829/pexels-photo-7195829.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=750&w=1260" 
+                    src="https://images.pexels.com/photos/1893556/pexels-photo-1893556.jpeg" 
                     alt="Tattoo Station" 
                     className="w-full h-full object-cover"
                   />
                 </div>
                 <div className="col-span-2 aspect-video rounded-lg overflow-hidden">
                   <img 
-                    src="https://images.pexels.com/photos/3848740/pexels-photo-3848740.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=750&w=1260" 
+                    src="https://images.pexels.com/photos/1894348/pexels-photo-1894348.jpeg" 
                     alt="Studio Entrance" 
                     className="w-full h-full object-cover"
                   />

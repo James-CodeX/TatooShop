@@ -16,7 +16,7 @@ const ArtistBio = () => {
             <div className="relative">
               <div className="aspect-[4/5] rounded-lg overflow-hidden">
                 <img
-                  src="https://images.pexels.com/photos/1759622/pexels-photo-1759622.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=750&w=1260"
+                  src="https://images.pexels.com/photos/2062877/pexels-photo-2062877.jpeg"
                   alt="Alex Rivera, Tattoo Artist"
                   className="w-full h-full object-cover"
                 />
